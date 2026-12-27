@@ -1,4 +1,4 @@
-# Hi, I'm Benjamin Collo 👋
+# Hi 👋
 
 I'm a Paris-based **legal professional in intellectual property, digital law and contracts**, with a focus on AI and open source.
 
